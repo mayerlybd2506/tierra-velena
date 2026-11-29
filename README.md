@@ -1,30 +1,46 @@
-# Tierra Veleña
 
-Sitio web para vender y dar a conocer productos artesanales y tradicionales de Vélez, Santander. Es un proyecto de la Universidad Nacional Abierta y a Distancia (UNAD), curso 202016907.
+# TIERRA VELEÑA
 
-**Autoras:** Mayerly Barrera Díaz y Yennifer Yulixa Álvarez García
-**Tutor:** Orlando Gómez Barboza
+**Plataforma web de comercio electrónico y divulgación cultural** dedicada a los productos artesanales y tradicionales de Vélez, Santander.
 
-El pago es de prueba: no se cobra nada ni se piden datos del banco.
+Proyecto de grado de Ingeniería de Sistemas de la Universidad Nacional Abierta y a Distancia (UNAD).
 
-## Qué hay en este repositorio
+**Autoras:** Mayerly Barrera Díaz y Yennifer Yulixa Álvarez García.
 
-- `tierra-velena/`: el tema de WordPress (versión 2.6.1). Tiene las páginas en PHP, los estilos, los scripts, las imágenes, los iconos y las tipografías. El archivo `inc/contenido.php` maneja los productores, la parte cultural, el pago de prueba, el formulario de contacto y el asistente de configuración.
-- `docs/`: guías de instalación, lista de funciones, diseño, instrumentos, requisitos y casos de prueba.
+## Sitio web del proyecto
 
-## Cómo instalarlo
+🌐 [Visitar Tierra Veleña](https://tierravelena.rf.gd/)
 
-1. Instalar y activar el plugin WooCommerce.
-2. Comprimir la carpeta `tierra-velena/` en un ZIP y subirlo en *Apariencia > Temas > Añadir nuevo > Subir tema*.
-3. Activar el tema y, en el menú *Tierra Veleña*, seguir los pasos del asistente.
-4. Ir a *Ajustes > Enlaces permanentes* y guardar los cambios.
+## Descripción
 
-Los pasos completos están en `docs/INSTALACION.md`.
+Tierra Veleña es una propuesta digital orientada a promover la cultura, las tradiciones y los productos representativos de Vélez, Santander, mediante una plataforma web que integra comercio electrónico y divulgación cultural.
 
-## Requisitos
+El proyecto busca dar visibilidad a los productos tradicionales y contribuir a la difusión del patrimonio cultural de la región.
 
-WordPress 6.0 o superior, PHP 7.4 o superior y WooCommerce.
+> **Prototipo académico:** el proceso de pago es simulado. No se procesan pagos reales ni se solicitan datos bancarios.
 
-## Licencia
+## Contenido del repositorio
 
-El código usa la licencia GPL-2.0 o posterior. Las tipografías Bitter y Source Sans 3 usan la licencia SIL Open Font License 1.1 (están en `tierra-velena/assets/fonts/`).
+| Carpeta | Descripción |
+|---|---|
+| `tierra-velena/` | Código fuente del tema de WordPress: PHP, CSS, JavaScript, imágenes, iconos y tipografías. |
+| `docs/` | Documentación técnica del proyecto. |
+
+## Tecnologías utilizadas
+
+- WordPress
+- WooCommerce
+- PHP
+- CSS
+- JavaScript
+
+## Licencias
+
+- Código: GPL-2.0-or-later.
+- Tipografías Bitter y Source Sans 3: SIL Open Font License 1.1.
+
+## Proyecto académico
+
+**Universidad Nacional Abierta y a Distancia (UNAD)**
+
+Ingeniería de Sistemas – Fase 4.
