@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 100" role="img" aria-label="Símbolo de Tierra Veleña">
+<defs><g id="f"><ellipse cy="-6" rx="4.6" ry="7" fill="#B52A68" transform="rotate(-40)"/><ellipse cy="-6" rx="4.6" ry="7" fill="#E0498F" transform="rotate(40)"/><ellipse cy="-6.5" rx="4.6" ry="7.5" fill="#CC3B7F"/><circle r="1.8" fill="#FFF1C9"/></g></defs>
+<path d="M8 96V46a42 42 0 0 1 84 0V96Z" fill="#1D4A2B"/><path d="M14 96V47a36 36 0 0 1 72 0V96Z" fill="#8CCBE8"/>
+<circle cx="76" cy="24" r="8" fill="#F2B632"/>
+<path d="M14 82C34 68 66 68 86 82V96H14Z" fill="#2E6B3F"/>
+<g transform="translate(14 40) scale(.18)"><g id="iglesia-velez">
+<path d="M84 160L200 86L316 160Z" fill="#C23B2E"/><path d="M200 86L168 160M200 86L232 160" stroke="#fff" stroke-width="4" opacity=".55"/>
+<rect x="96" y="150" width="208" height="130" fill="#FAF7EE"/>
+<path d="M92 154L200 100L308 154Z" fill="#FAF7EE" stroke="#B3302B" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="200" cy="130" r="16" fill="#FFFDF4" stroke="#B3302B" stroke-width="5"/><path d="M200 116V144M186 130H214M190 120L210 140M210 120L190 140" stroke="#B9C2C8" stroke-width="1.5"/>
+<rect x="96" y="160" width="208" height="7" fill="#B3302B"/><rect x="96" y="262" width="208" height="18" fill="#B3302B"/><rect x="96" y="258" width="208" height="4" fill="#8F2421"/>
+<rect x="96" y="160" width="7" height="102" fill="#B3302B"/><rect x="297" y="160" width="7" height="102" fill="#B3302B"/><rect x="152" y="167" width="6" height="91" fill="#B3302B"/><rect x="242" y="167" width="6" height="91" fill="#B3302B"/>
+<path d="M114 248V212a13 13 0 0 1 26 0V248Z" fill="#EEF1F3" stroke="#B3302B" stroke-width="3.5"/><path d="M120.5 248V212M127 248V208M133.5 248V212M116 224H138M116 236H138" stroke="#B9C2C8" stroke-width="1.4"/><path d="M260 248V212a13 13 0 0 1 26 0V248Z" fill="#EEF1F3" stroke="#B3302B" stroke-width="3.5"/><path d="M266.5 248V212M273 248V208M279.5 248V212M262 224H284M262 236H284" stroke="#B9C2C8" stroke-width="1.4"/>
+<path d="M168 262V218a32 32 0 0 1 64 0V262Z" fill="#FAF7EE" stroke="#B3302B" stroke-width="7"/>
+<path d="M175 262V220a25 25 0 0 1 50 0V262Z" fill="#5A3A28"/><path d="M200 195V262M185 222H215M185 242H215" stroke="#3B2416" stroke-width="2.5"/><circle cx="194" cy="240" r="2" fill="#E0A63A"/><circle cx="206" cy="240" r="2" fill="#E0A63A"/>
+<rect x="160" y="262" width="80" height="6" fill="#D9C79B"/><rect x="154" y="268" width="92" height="6" fill="#CDB988"/>
+<g>
+<rect x="20" y="118" width="76" height="162" fill="#FAF7EE"/><rect x="20" y="118" width="7" height="162" fill="#B3302B"/><rect x="89" y="118" width="7" height="162" fill="#B3302B"/>
+<rect x="15" y="112" width="86" height="9" fill="#B3302B"/><rect x="17" y="121" width="82" height="3" fill="#8F2421"/>
+<rect x="31" y="62" width="54" height="50" fill="#FAF7EE"/>
+<rect x="31" y="62" width="5" height="50" fill="#B3302B"/><rect x="48" y="62" width="4" height="50" fill="#B3302B"/><rect x="64" y="62" width="4" height="50" fill="#B3302B"/><rect x="80" y="62" width="5" height="50" fill="#B3302B"/>
+<path d="M37 110V84a5.5 5.5 0 0 1 11 0V110ZM53 110V84a5 5 0 0 1 10 0V110ZM70 110V84a5.5 5.5 0 0 1 11 0V110Z" fill="#5A3A28"/>
+<rect x="28" y="56" width="60" height="7" fill="#B3302B"/>
+<path d="M32 56C32 26 44 8 58 8S84 26 84 56Z" fill="#F3F5F7"/>
+<path d="M58 8V56M49 12C41 26 39 42 39 56M67 12C75 26 77 42 77 56" stroke="#B3302B" stroke-width="3" fill="none"/>
+<circle cx="49" cy="40" r="4.5" fill="#fff" stroke="#B3302B" stroke-width="2"/><circle cx="67" cy="40" r="4.5" fill="#fff" stroke="#B3302B" stroke-width="2"/><circle cx="58" cy="26" r="4" fill="#fff" stroke="#B3302B" stroke-width="2"/>
+<rect x="54" y="-2" width="8" height="12" fill="#FAF7EE"/><path d="M52 -2A6 6 0 0 1 64 -2Z" fill="#F3F5F7" stroke="#B3302B" stroke-width="1.5"/><rect x="57" y="-22" width="2.4" height="18" fill="#6B6B6B"/>
+<circle cx="58" cy="146" r="13" fill="#FFFDF4" stroke="#8F2421" stroke-width="3.5"/><path d="M58 146V137M58 146L64 150" stroke="#222" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M46 232V192a12 12 0 0 1 24 0V232Z" fill="#5A3A28" stroke="#B3302B" stroke-width="3"/>
+<circle cx="58" cy="252" r="9" fill="#FFF6DF" stroke="#B3302B" stroke-width="3"/><circle cx="58" cy="252" r="3.5" fill="#B3302B"/>
+</g><g>
+<rect x="304" y="118" width="76" height="162" fill="#FAF7EE"/><rect x="304" y="118" width="7" height="162" fill="#B3302B"/><rect x="373" y="118" width="7" height="162" fill="#B3302B"/>
+<rect x="299" y="112" width="86" height="9" fill="#B3302B"/><rect x="301" y="121" width="82" height="3" fill="#8F2421"/>
+<rect x="315" y="62" width="54" height="50" fill="#FAF7EE"/>
+<rect x="315" y="62" width="5" height="50" fill="#B3302B"/><rect x="332" y="62" width="4" height="50" fill="#B3302B"/><rect x="348" y="62" width="4" height="50" fill="#B3302B"/><rect x="364" y="62" width="5" height="50" fill="#B3302B"/>
+<path d="M321 110V84a5.5 5.5 0 0 1 11 0V110ZM337 110V84a5 5 0 0 1 10 0V110ZM354 110V84a5.5 5.5 0 0 1 11 0V110Z" fill="#5A3A28"/>
+<rect x="312" y="56" width="60" height="7" fill="#B3302B"/>
+<path d="M316 56C316 26 328 8 342 8S368 26 368 56Z" fill="#F3F5F7"/>
+<path d="M342 8V56M333 12C325 26 323 42 323 56M351 12C359 26 361 42 361 56" stroke="#B3302B" stroke-width="3" fill="none"/>
+<circle cx="333" cy="40" r="4.5" fill="#fff" stroke="#B3302B" stroke-width="2"/><circle cx="351" cy="40" r="4.5" fill="#fff" stroke="#B3302B" stroke-width="2"/><circle cx="342" cy="26" r="4" fill="#fff" stroke="#B3302B" stroke-width="2"/>
+<rect x="338" y="-2" width="8" height="12" fill="#FAF7EE"/><path d="M336 -2A6 6 0 0 1 348 -2Z" fill="#F3F5F7" stroke="#B3302B" stroke-width="1.5"/><rect x="341" y="-22" width="2.4" height="18" fill="#6B6B6B"/>
+<circle cx="342" cy="146" r="13" fill="#FFFDF4" stroke="#8F2421" stroke-width="3.5"/><path d="M342 146V137M342 146L348 150" stroke="#222" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M330 232V192a12 12 0 0 1 24 0V232Z" fill="#5A3A28" stroke="#B3302B" stroke-width="3"/>
+<circle cx="342" cy="252" r="9" fill="#FFF6DF" stroke="#B3302B" stroke-width="3"/><circle cx="342" cy="252" r="3.5" fill="#B3302B"/>
+</g>
+<rect x="10" y="278" width="380" height="6" fill="#D9C79B"/>
+</g></g>
+<use href="#f" transform="translate(22 36)"/><use href="#f" transform="translate(31 27) scale(.8)"/>
+<text x="112" y="56" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="40" letter-spacing="3" fill="#1D4A2B">TIERRA VELEÑA</text><text x="114" y="82" font-family="system-ui, Arial, sans-serif" font-size="15" letter-spacing="5" fill="#B24A26">VÉLEZ · SANTANDER</text></svg>
